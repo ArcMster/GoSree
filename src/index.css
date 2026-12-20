@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wedding-gold: #D4AF37;
+  --color-wedding-goldLight: #F3E5AB;
+  --color-wedding-rose: #8C304F;
+  --color-wedding-burgundy: #581825;
+  --color-wedding-cream: #FCF9F2;
+  --color-wedding-sage: #8F9779;
+
+  --font-serif: "Cormorant Garamond", serif;
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Montserrat", sans-serif;
+}
+
+@layer utilities {
+  .animate-fade-in-up {
+    animation: fadeInUp 1s ease-out forwards;
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FCF9F2;
+}
+::-webkit-scrollbar-thumb {
+  background: #8C304F;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #581825;
+}

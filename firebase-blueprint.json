@@ -1,0 +1,24 @@
+{
+  "entities": {
+    "Wish": {
+      "title": "Wish",
+      "description": "A guestbook blessing for the wedding",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "description": "Name of the guest" },
+        "message": { "type": "string", "description": "The message/blessing containing the actual content" },
+        "design": { "type": "string", "description": "The visual design style (gold, burgundy, etc)" },
+        "relationship": { "type": "string", "description": "Relationship to the couple" },
+        "likes": { "type": "number", "description": "Number of likes/hearts on the blessing" },
+        "timestamp": { "type": "number", "description": "Epoch timestamp" }
+      },
+      "required": ["name", "message", "design", "relationship", "likes", "timestamp"]
+    }
+  },
+  "firestore": {
+    "wishes": {
+      "schema": { "$ref": "#/entities/Wish" },
+      "description": "Stores guestbook wishes/blessings."
+    }
+  }
+}

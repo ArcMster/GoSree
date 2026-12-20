@@ -1,0 +1,6 @@
+{
+  "name": "Sreenath & Gopika Wedding",
+  "description": "Wedding invitation and celebration website for Sreenath and Gopika.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
